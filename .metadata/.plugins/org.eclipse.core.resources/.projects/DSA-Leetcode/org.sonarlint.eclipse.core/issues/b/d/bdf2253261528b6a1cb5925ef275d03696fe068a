@@ -1,5 +1,10 @@
 
-j	java:S106L"9Replace this use of System.out or System.err by a logger.(Ü¾×´8¡›úÅ˜2H1RMAJORZ
+j	java:S106Z"9Replace this use of System.out or System.err by a logger.(˜òÊR8¡›úÅ˜2H.RMAJORZ
 CODE_SMELL
-j	java:S106?"9Replace this use of System.out or System.err by a logger.(ØÚš¸8§æªù•2H0RMAJORZ
+s	java:S125X"<This block of commented-out lines of code should be removed.(Ïöà£şÿÿÿÿ8¿¼ê«Ç3H.RMAJORZ
+CODE_SMELL
+e
+java:S1128"-Remove this unused import 'java.util.Arrays'.(î–˜Éüÿÿÿÿ8¿¼ê«Ç3H‘.RMINORZ
+CODE_SMELL
+k	java:S106?"9Replace this use of System.out or System.err by a logger.(ØÚš¸8§æªù•2H“.RMAJORZ
 CODE_SMELL

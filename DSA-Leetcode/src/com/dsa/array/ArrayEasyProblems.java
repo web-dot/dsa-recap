@@ -68,12 +68,26 @@ public class ArrayEasyProblems {
 		return count;
 	}
 	
+	// frequency of elements in array
+	public static Map<Integer, Integer> countFreq(int[] nums){
+		Map<Integer, Integer> map = new HashMap<>();
+		for(int num:nums) {
+			if(map.containsKey(num)) {
+				map.put(num, map.get(num)+1);
+			}else {				
+				map.put(num, 1);
+			}
+		}
+		return map;
+	}
+	
 	
     
     
 	public static void main(String[] args) {
-		List<Integer> arr = Arrays.asList(-1,1,2,3,1);
-		System.out.println(countPairsByMap(arr, 2));
+//		List<Integer> arr = Arrays.asList(-1,1,2,3,1);
+		int[] arr = {1,1,2,3,3,4}; 
+		System.out.println(countFreq(arr));
 	}
 
 }

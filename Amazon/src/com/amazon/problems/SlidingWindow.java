@@ -8,7 +8,14 @@ import java.util.Map;
 
 public class SlidingWindow {
 
-	
+	/**
+	 * length of longest substring
+	 * find max average
+	 * find anagrams
+	 * permutation in string
+	 * max sum of distinct subarray
+	 * 
+	 * */
 	// longest substring with non-repeating chars
 	public static int lengthOfLongestSubstring(String s) {
 		int start = 0;
@@ -91,8 +98,9 @@ public class SlidingWindow {
 		return result;
 	}
 	
-	// permutation i nstring
+	// permutation in string
 	public static boolean checkInclusion(String s1, String s2) {
+		if (s2.length() < s1.length()) return false;
 		int[] pcount = new int[26];
 		int[] window = new int[26];
 		
@@ -160,8 +168,9 @@ public class SlidingWindow {
 	
 	public static void main(String[] args) {
 		int[] arr = {1,5,4,2,9,9,9};
-		System.out.println(maximumSubarraySum(arr, 3));
-
+//		System.out.println(maximumSubarraySum(arr, 3));
+//		System.out.println(findAnagrams("cbaebabacd", "abc"));
+		System.out.println(lengthOfLongestSubstring("pwwkew"));
 	}
 
 }
