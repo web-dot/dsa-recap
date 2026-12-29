@@ -133,11 +133,13 @@ public class K_Graph {
 	// Pacific Atlantic
 	public static List<List<Integer>> pacificAtlantic(int[][] heights){
 		
-		Set<String> pacific = new HashSet<>();
-		Set<String> atlantic = new HashSet<>();
+		
 		
 		int rows = heights.length;
 		int cols = heights[0].length;
+		
+		boolean[][] pacific = new boolean[rows][cols];
+		boolean[][] atlantic = new boolean[rows][cols];
 		
 		for(int i=0; i<cols; i++) {
 			dfsPacificAtlantic(0, i, heights, pacific, heights[0][i]);
@@ -148,12 +150,10 @@ public class K_Graph {
 			dfsPacificAtlantic(i, 0, heights, pacific, heights[i][0]);
 			dfsPacificAtlantic(i, cols-1, heights, atlantic, heights[i][cols-1]);
 		}
-		System.out.println(pacific);
-		System.out.println(atlantic);
 		List<List<Integer>> result = new ArrayList<>();
 		for(int i=0; i<rows; i++) {
 			for(int j=0; j<cols; j++) {
-				if(pacific.contains(i+","+j) && atlantic.contains(i+","+j)) {
+				if(pacific[i][j] && atlantic[i][j]) {
 					List<Integer> list = new ArrayList<>();
 					list.add(i);
 					list.add(j);
@@ -164,12 +164,13 @@ public class K_Graph {
 		return result;
 	}
 	
-	public static void dfsPacificAtlantic(int row, int col, int[][] heights, Set<String> visit, int prevHeight) {
+	public static void dfsPacificAtlantic(int row, int col, int[][] heights, boolean[][] visit, int prevHeight) {
 		if(row < 0 || row >= heights.length || col < 0 || col >= heights[0].length
-				|| visit.contains(row+","+col) || heights[row][col] < prevHeight) {
+				|| visit[row][col] || heights[row][col] < prevHeight) {
 			return;
 		}
-		visit.add(row + "," + col);
+		
+		visit[row][col] = true;
 		dfsPacificAtlantic(row + 1, col, heights, visit, heights[row][col]);
 		dfsPacificAtlantic(row - 1, col, heights, visit, heights[row][col]);
 		dfsPacificAtlantic(row, col + 1, heights, visit, heights[row][col]);
