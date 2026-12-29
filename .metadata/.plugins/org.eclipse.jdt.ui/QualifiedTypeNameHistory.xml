@@ -42,7 +42,6 @@
     <fullyQualifiedTypeName name="java.util.Comparator"/>
     <fullyQualifiedTypeName name="java.util.List"/>
     <fullyQualifiedTypeName name="DelotteTest.Student"/>
-    <fullyQualifiedTypeName name="java.util.Arrays"/>
     <fullyQualifiedTypeName name="DelotteTest.Tester"/>
     <fullyQualifiedTypeName name="DelotteTest.IsEligible"/>
     <fullyQualifiedTypeName name="com.creational.factory_pattern.EmailNotification"/>
@@ -51,5 +50,8 @@
     <fullyQualifiedTypeName name="com.creational.factory_pattern.Notification"/>
     <fullyQualifiedTypeName name="com.creational.factory_pattern.NotificationFactory"/>
     <fullyQualifiedTypeName name="java.security.acl.NotOwnerException"/>
+    <fullyQualifiedTypeName name="com.neet250.com.Node"/>
+    <fullyQualifiedTypeName name="javax.swing.text.Highlighter.Highlight"/>
     <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="java.util.Arrays"/>
 </qualifiedTypeNameHistroy>
