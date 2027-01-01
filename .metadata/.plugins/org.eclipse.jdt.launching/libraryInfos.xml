@@ -20,4 +20,5 @@
             <entry path="C:\Program Files\JAVA_HOME\jdk1.8.0_241\jre\lib\endorsed"/>
         </endorsedDirs>
     </libraryInfo>
+    <libraryInfo home="C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot" version="17.0.17"/>
 </libraryInfos>

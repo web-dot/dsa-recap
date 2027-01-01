@@ -8,7 +8,6 @@
     <fullyQualifiedTypeName name="com.creational.animal_factory.AnimalFactory"/>
     <fullyQualifiedTypeName name="com.reaplly.progrmming.GrandFather"/>
     <fullyQualifiedTypeName name="com.reaplly.progrmming.Derived"/>
-    <fullyQualifiedTypeName name="java.lang.Override"/>
     <fullyQualifiedTypeName name="com.reaplly.progrmming.JavaTest"/>
     <fullyQualifiedTypeName name="java.util.LinkedHashSet"/>
     <fullyQualifiedTypeName name="com.reaplly.progrmming.Product"/>
@@ -54,4 +53,6 @@
     <fullyQualifiedTypeName name="javax.swing.text.Highlighter.Highlight"/>
     <fullyQualifiedTypeName name="java.util.ArrayList"/>
     <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="java.util.Objects"/>
+    <fullyQualifiedTypeName name="java.lang.Override"/>
 </qualifiedTypeNameHistroy>

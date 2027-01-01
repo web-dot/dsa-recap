@@ -132,9 +132,6 @@ public class K_Graph {
 	
 	// Pacific Atlantic
 	public static List<List<Integer>> pacificAtlantic(int[][] heights){
-		
-		
-		
 		int rows = heights.length;
 		int cols = heights[0].length;
 		
